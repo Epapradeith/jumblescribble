@@ -1,0 +1,72 @@
+export interface Movie {
+title: string;
+category: string;
+}
+
+export const movies: Movie[] = [
+// Hollywood 2020-2025
+{ title: "Tenet", category: "Hollywood" },
+{ title: "Wonder Woman 1984", category: "Hollywood" },
+{ title: "Dune", category: "Hollywood" },
+{ title: "No Time To Die", category: "Hollywood" },
+{ title: "Spider-Man: No Way Home", category: "Hollywood" },
+{ title: "The Batman", category: "Hollywood" },
+{ title: "Top Gun: Maverick", category: "Hollywood" },
+{ title: "Everything Everywhere All At Once", category: "Hollywood" },
+{ title: "Black Panther: Wakanda Forever", category: "Hollywood" },
+{ title: "Avatar: The Way Of Water", category: "Hollywood" },
+{ title: "Guardians Of The Galaxy Vol 3", category: "Hollywood" },
+{ title: "Oppenheimer", category: "Hollywood" },
+{ title: "Barbie", category: "Hollywood" },
+{ title: "John Wick 4", category: "Hollywood" },
+{ title: "Ant-Man And The Wasp Quantumania", category: "Hollywood" },
+{ title: "The Flash", category: "Hollywood" },
+{ title: "Mission Impossible Dead Reckoning Part One", category: "Hollywood" },
+{ title: "The Marvels", category: "Hollywood" },
+{ title: "Haunted Mansion", category: "Hollywood" },
+{ title: "Shazam Fury Of The Gods", category: "Hollywood" },
+
+// Bollywood 2020-2025
+{ title: "Tanhaji", category: "Bollywood" },
+{ title: "Shershaah", category: "Bollywood" },
+{ title: "Sooryavanshi", category: "Bollywood" },
+{ title: "83", category: "Bollywood" },
+{ title: "Bhool Bhulaiyaa 2", category: "Bollywood" },
+{ title: "Brahmastra Part One Shiva", category: "Bollywood" },
+{ title: "Gangubai Kathiawadi", category: "Bollywood" },
+{ title: "Jawan", category: "Bollywood" },
+{ title: "Pathaan", category: "Bollywood" },
+{ title: "Dream Girl 2", category: "Bollywood" },
+{ title: "Rocky Aur Rani Ki Prem Kahani", category: "Bollywood" },
+{ title: "Tiger 3", category: "Bollywood" },
+{ title: "Selfiee", category: "Bollywood" },
+{ title: "Kisi Ka Bhai Kisi Ki Jaan", category: "Bollywood" },
+{ title: "Animal", category: "Bollywood" },
+{ title: "Gadar 2", category: "Bollywood" },
+{ title: "Dunki", category: "Bollywood" },
+{ title: "Bade Miyan Chote Miyan", category: "Bollywood" },
+{ title: "Rocky Aur Rani Ki Prem Kahani 2", category: "Bollywood" },
+{ title: "Cirkus", category: "Bollywood" },
+
+// Tollywood 2020-2025
+{ title: "Ala Vaikunthapurramuloo", category: "Tollywood" },
+{ title: "Sarileru Neekevvaru", category: "Tollywood" },
+{ title: "Pushpa The Rise", category: "Tollywood" },
+{ title: "RRR", category: "Tollywood" },
+{ title: "Sarkaru Vaari Paata", category: "Tollywood" },
+{ title: "F3 The Finale", category: "Tollywood" },
+{ title: "Bhagavanth Kesari", category: "Tollywood" },
+{ title: "Bheemla Nayak", category: "Tollywood" },
+{ title: "Radhe Shyam", category: "Tollywood" },
+{ title: "Love Story", category: "Tollywood" },
+{ title: "Acharya", category: "Tollywood" },
+{ title: "Vakeel Saab", category: "Tollywood" },
+{ title: "Pelli Sandadi", category: "Tollywood" },
+{ title: "Maharshi", category: "Tollywood" },
+{ title: "Jersey", category: "Tollywood" },
+{ title: "Magadheera", category: "Tollywood" },
+{ title: "Arjun Reddy", category: "Tollywood" },
+{ title: "Varisu", category: "Tollywood" },
+{ title: "Veera Simha Reddy", category: "Tollywood" },
+{ title: "RRR Part 2", category: "Tollywood" }
+];
